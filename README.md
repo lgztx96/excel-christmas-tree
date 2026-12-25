@@ -31,7 +31,7 @@
 ## 🚀 快速使用
 
 ### 方式一：直接下载即玩（无需安装 Python）
-1. 直接下载本仓库中的 [`圣诞树.xlsx`](./圣诞树.xlsx) 到桌面；
+1. 下载 [`圣诞树.xlsx`](./圣诞树.xlsx) 和 [`player.html`](./player.html) 到同一个文件夹；
 2. 用 **Microsoft Excel** 或 **WPS 表格** 打开（一打开即呈现完整点亮画面）；
 3. 如需在工作表中手动刷新公式动画，可按 `F9`；如需自动播放，请打开同目录的 [`player.html`](./player.html)，由浏览器播放动画；
 4. 点击右下角 **`📖 制作方法`** 按钮，可查看完整 1:1 手动复刻步骤与填色图纸。
@@ -74,7 +74,7 @@ python generate.py --shortcut
 2. **部署到桌面 / 创建快捷方式**：
    - **若本机已安装 Python 3（Windows）**：运行 `python ~/excel-christmas-tree/generate.py --shortcut`（会在项目目录生成最新 `圣诞树.xlsx`，并在用户桌面创建 `圣诞树.lnk` 快捷方式）；如用户希望文件本身就在桌面，运行 `python ~/excel-christmas-tree/generate.py --desktop`。
    - **若本机未安装 Python 3（或 macOS/Linux）**：直接将仓库中现成的 `圣诞树.xlsx` 复制到用户桌面（`~/Desktop/圣诞树.xlsx`）。
-3. **告知用户玩法**：双击桌面的 `圣诞树.xlsx`（或快捷方式）用 Excel / WPS 打开 → 按住 **`F9`** 播放闪烁动画 → 改 **`C50`**（`1`–`4`）切换 4 种灯效 → 改 **`BZ50`**（`1`/`0`）开关飘雪 → 点击右下角 **`📖 制作方法`** 可查看手把手复刻教程。
+3. **告知用户玩法**：用 Excel / WPS 打开 `圣诞树.xlsx` 查看工作簿；双击同目录的 `player.html` 用浏览器自动播放动画（目标 30 FPS），可切换 4 种灯效、开关飘雪和暂停 / 继续。工作表公式仍可按 **F9** 手动刷新。
 
 ---
 
